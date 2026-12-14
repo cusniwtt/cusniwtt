@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./hardestgifs-2124970561378066941-1.gif" alt="Animated GIF" width="100%">
+  <img src="./aungpao-2.gif" alt="Animated GIF" width="100%">
 </p>
